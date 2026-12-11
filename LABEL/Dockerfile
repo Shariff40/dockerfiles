@@ -1,0 +1,6 @@
+FROM almalinux:9
+LABEL course="docker"\
+      trainer="siva"\
+      duration="10 hours"\
+       
+ 
